@@ -1,0 +1,901 @@
+{
+  "name": "Armenia",
+  "slug": "armenia",
+  "iso2": "AM",
+  "accent": "#D90012",
+  "capital": "Yerevan",
+  "officialName": "Republic of Armenia",
+  "tagline": "Yerevan files of the Pashinyan government, from the ID card to the high-tech industry ministry",
+  "population": "~3.0 million (2025 estimate)",
+  "departmentsOnline": 13,
+  "languages": [
+    "Armenian"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Education, science, culture, and sport are one ministry, as in the third Pashinyan government",
+    "High-tech industry is its own minister",
+    "The ten marzes plus Yerevan are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education-science-culture-and-sport",
+    "ministry-of-finance",
+    "ministry-of-internal-affairs",
+    "ministry-of-foreign-affairs",
+    "ministry-of-justice"
+  ],
+  "nationalFocus": "Pashinyan's cabinet in Yerevan: the identity card, health, the combined education ministry, and high-tech industry.",
+  "geo": {
+    "levels": [
+      "Marz",
+      "Municipality",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Yerevan",
+        "districts": [
+          {
+            "name": "Kentron",
+            "areas": [
+              "Kentron",
+              "Ajapnyak"
+            ]
+          },
+          {
+            "name": "Ajapnyak",
+            "areas": [
+              "Ajapnyak",
+              "Kentron"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aragatsotn",
+        "districts": [
+          {
+            "name": "Ashtarak",
+            "areas": [
+              "Ashtarak",
+              "Talin"
+            ]
+          },
+          {
+            "name": "Talin",
+            "areas": [
+              "Talin",
+              "Ashtarak"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ararat",
+        "districts": [
+          {
+            "name": "Artashat",
+            "areas": [
+              "Artashat",
+              "Masis"
+            ]
+          },
+          {
+            "name": "Masis",
+            "areas": [
+              "Masis",
+              "Artashat"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Armavir",
+        "districts": [
+          {
+            "name": "Armavir",
+            "areas": [
+              "Armavir",
+              "Vagharshapat"
+            ]
+          },
+          {
+            "name": "Vagharshapat",
+            "areas": [
+              "Vagharshapat",
+              "Armavir"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gegharkunik",
+        "districts": [
+          {
+            "name": "Gavar",
+            "areas": [
+              "Gavar",
+              "Sevan"
+            ]
+          },
+          {
+            "name": "Sevan",
+            "areas": [
+              "Sevan",
+              "Gavar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kotayk",
+        "districts": [
+          {
+            "name": "Hrazdan",
+            "areas": [
+              "Hrazdan",
+              "Abovyan"
+            ]
+          },
+          {
+            "name": "Abovyan",
+            "areas": [
+              "Abovyan",
+              "Hrazdan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lori",
+        "districts": [
+          {
+            "name": "Vanadzor",
+            "areas": [
+              "Vanadzor",
+              "Alaverdi"
+            ]
+          },
+          {
+            "name": "Alaverdi",
+            "areas": [
+              "Alaverdi",
+              "Vanadzor"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shirak",
+        "districts": [
+          {
+            "name": "Gyumri",
+            "areas": [
+              "Gyumri",
+              "Artik"
+            ]
+          },
+          {
+            "name": "Artik",
+            "areas": [
+              "Artik",
+              "Gyumri"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Syunik",
+        "districts": [
+          {
+            "name": "Kapan",
+            "areas": [
+              "Kapan",
+              "Goris"
+            ]
+          },
+          {
+            "name": "Goris",
+            "areas": [
+              "Goris",
+              "Kapan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tavush",
+        "districts": [
+          {
+            "name": "Ijevan",
+            "areas": [
+              "Ijevan",
+              "Dilijan"
+            ]
+          },
+          {
+            "name": "Dilijan",
+            "areas": [
+              "Dilijan",
+              "Ijevan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vayots Dzor",
+        "districts": [
+          {
+            "name": "Yeghegnadzor",
+            "areas": [
+              "Yeghegnadzor",
+              "Vayk"
+            ]
+          },
+          {
+            "name": "Vayk",
+            "areas": [
+              "Vayk",
+              "Yeghegnadzor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, backed by the National Assembly, leads the government.",
+  "executive": "Verified 2 December 2026: President Vahagn Khachaturyan; Prime Minister Nikol Pashinyan leads the third Pashinyan government. Internal affairs, high-tech industry, and emergency situations are separate ministries.",
+  "repoDescription": "Armenia portal for Nikol Pashinyan's third government: the identity card, the high-tech industry ministry, and marz files from Yerevan. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Third_Pashinyan_government",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "The Ministry of Health in Yerevan runs the public health system and the state health insurance papers residents file with the identity card.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "State health insurance file",
+          "description": "State health insurance file is filed with Ministry of Health. The Ministry of Health in Yerevan runs the public health system and the state health insurance papers residents file with the identity card."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is filed with Ministry of Health. The Ministry of Health in Yerevan runs the public health system and the state health insurance papers residents file with the identity card."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Health. The Ministry of Health in Yerevan runs the public health system and the state health insurance papers residents file with the identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the State health insurance file file, so Ministry of Health sends the applicant back.",
+        "Hospital referral slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Health will not open a State health insurance file file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral with the Armenian identity card until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File State health insurance file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for State health insurance file",
+              "body": "The Ministry of Health in Yerevan runs the public health system and the state health insurance papers residents file with the identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the State health insurance file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the State health insurance file receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education-science-culture-and-sport",
+      "name": "Ministry of Education, Science, Culture and Sport",
+      "description": "Education, science, culture, and sport are a single ministry in the third Pashinyan government, covering schools and the science committee.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education, Science, Culture and Sport. Education, science, culture, and sport are a single ministry in the third Pashinyan government, covering schools and the science committee."
+        },
+        {
+          "name": "University admission file",
+          "description": "University admission file is filed with Ministry of Education, Science, Culture and Sport. Education, science, culture, and sport are a single ministry in the third Pashinyan government, covering schools and the science committee."
+        },
+        {
+          "name": "Culture grant",
+          "description": "Culture grant is filed with Ministry of Education, Science, Culture and Sport. Education, science, culture, and sport are a single ministry in the third Pashinyan government, covering schools and the science committee."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the School enrolment file, so Ministry of Education, Science, Culture and Sport sends the applicant back.",
+        "University admission file slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Culture grant was issued without the stamp Ministry of Education, Science, Culture and Sport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Education, Science, Culture and Sport will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for University admission file with the Armenian identity card until Ministry of Education, Science, Culture and Sport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "Education, science, culture, and sport are a single ministry in the third Pashinyan government, covering schools and the science committee. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "The Ministry of Finance and the State Revenue Committee collect taxes. It is separate from the economy ministry.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Taxpayer identification",
+          "description": "Taxpayer identification is filed with Ministry of Finance. The Ministry of Finance and the State Revenue Committee collect taxes. It is separate from the economy ministry."
+        },
+        {
+          "name": "Tax return receipt",
+          "description": "Tax return receipt is filed with Ministry of Finance. The Ministry of Finance and the State Revenue Committee collect taxes. It is separate from the economy ministry."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. The Ministry of Finance and the State Revenue Committee collect taxes. It is separate from the economy ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Taxpayer identification file, so Ministry of Finance sends the applicant back.",
+        "Tax return receipt slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Customs declaration was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Finance will not open a Taxpayer identification file from a phone photo alone.",
+        "Keep the stamped receipt for Tax return receipt with the Armenian identity card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Taxpayer identification",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Taxpayer identification",
+              "body": "The Ministry of Finance and the State Revenue Committee collect taxes. It is separate from the economy ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Taxpayer identification form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Taxpayer identification receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "description": "Internal affairs covers the police and the identity-card process. It is the ministry Pashinyan built in place of a standalone police ministry.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Identity card is filed with Ministry of Internal Affairs. Internal affairs covers the police and the identity-card process. It is the ministry Pashinyan built in place of a standalone police ministry."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of Internal Affairs. Internal affairs covers the police and the identity-card process. It is the ministry Pashinyan built in place of a standalone police ministry."
+        },
+        {
+          "name": "Passport file",
+          "description": "Passport file is filed with Ministry of Internal Affairs. Internal affairs covers the police and the identity-card process. It is the ministry Pashinyan built in place of a standalone police ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Identity card file, so Ministry of Internal Affairs sends the applicant back.",
+        "Police clearance slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Passport file was issued without the stamp Ministry of Internal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Internal Affairs will not open a Identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Police clearance with the Armenian identity card until Ministry of Internal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Identity card",
+              "body": "Internal affairs covers the police and the identity-card process. It is the ministry Pashinyan built in place of a standalone police ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Identity card receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Foreign affairs handles consular registration and apostilles for documents used abroad.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and apostilles for documents used abroad."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and apostilles for documents used abroad."
+        },
+        {
+          "name": "Visa-related note",
+          "description": "Visa-related note is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and apostilles for documents used abroad."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Consular registration file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Apostille slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Visa-related note was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Apostille with the Armenian identity card until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Foreign affairs handles consular registration and apostilles for documents used abroad. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Justice issues criminal-record extracts and supervises the notary system. Residents open the file in Yerevan and must show the Armenian identity card.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record extract",
+          "description": "Criminal record extract is filed with Ministry of Justice. Justice issues criminal-record extracts and supervises the notary system. Residents open the file in Yerevan and must show the Armenian identity card."
+        },
+        {
+          "name": "Notary copy",
+          "description": "Notary copy is filed with Ministry of Justice. Justice issues criminal-record extracts and supervises the notary system. Residents open the file in Yerevan and must show the Armenian identity card."
+        },
+        {
+          "name": "Civil registry correction",
+          "description": "Civil registry correction is filed with Ministry of Justice. Justice issues criminal-record extracts and supervises the notary system. Residents open the file in Yerevan and must show the Armenian identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Criminal record extract file, so Ministry of Justice sends the applicant back.",
+        "Notary copy slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Civil registry correction was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Justice will not open a Criminal record extract file from a phone photo alone.",
+        "Keep the stamped receipt for Notary copy with the Armenian identity card until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record extract",
+              "body": "Justice issues criminal-record extracts and supervises the notary system. Residents open the file in Yerevan and must show the Armenian identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Criminal record extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record extract receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labor-and-social-affairs",
+      "name": "Ministry of Labor and Social Affairs",
+      "description": "Labour and social affairs run pensions, disability assessments, and employment programmes.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Pension file",
+          "description": "Pension file is filed with Ministry of Labor and Social Affairs. Labour and social affairs run pensions, disability assessments, and employment programmes."
+        },
+        {
+          "name": "Disability assessment",
+          "description": "Disability assessment is filed with Ministry of Labor and Social Affairs. Labour and social affairs run pensions, disability assessments, and employment programmes."
+        },
+        {
+          "name": "Employment programme enrolment",
+          "description": "Employment programme enrolment is filed with Ministry of Labor and Social Affairs. Labour and social affairs run pensions, disability assessments, and employment programmes."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Pension file file, so Ministry of Labor and Social Affairs sends the applicant back.",
+        "Disability assessment slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Employment programme enrolment was issued without the stamp Ministry of Labor and Social Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Labor and Social Affairs will not open a Pension file file from a phone photo alone.",
+        "Keep the stamped receipt for Disability assessment with the Armenian identity card until Ministry of Labor and Social Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pension file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Pension file",
+              "body": "Labour and social affairs run pensions, disability assessments, and employment programmes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Pension file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Pension file receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy",
+      "name": "Ministry of Economy",
+      "description": "The economy ministry licenses businesses and investment projects. Tax collection stays with finance.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Business registration extract",
+          "description": "Business registration extract is filed with Ministry of Economy. The economy ministry licenses businesses and investment projects. Tax collection stays with finance."
+        },
+        {
+          "name": "Investment certificate",
+          "description": "Investment certificate is filed with Ministry of Economy. The economy ministry licenses businesses and investment projects. Tax collection stays with finance."
+        },
+        {
+          "name": "Licence renewal",
+          "description": "Licence renewal is filed with Ministry of Economy. The economy ministry licenses businesses and investment projects. Tax collection stays with finance."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Business registration extract file, so Ministry of Economy sends the applicant back.",
+        "Investment certificate slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licence renewal was issued without the stamp Ministry of Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Economy will not open a Business registration extract file from a phone photo alone.",
+        "Keep the stamped receipt for Investment certificate with the Armenian identity card until Ministry of Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business registration extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business registration extract",
+              "body": "The economy ministry licenses businesses and investment projects. Tax collection stays with finance. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Business registration extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business registration extract receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-high-tech-industry",
+      "name": "Ministry of High-Tech Industry",
+      "description": "High-tech industry is its own minister, covering digital government programmes and the tech sector. It is not a unit inside the economy ministry.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Digital service account",
+          "description": "Digital service account is filed with Ministry of High-Tech Industry. High-tech industry is its own minister, covering digital government programmes and the tech sector. It is not a unit inside the economy ministry."
+        },
+        {
+          "name": "Tech company certificate",
+          "description": "Tech company certificate is filed with Ministry of High-Tech Industry. High-tech industry is its own minister, covering digital government programmes and the tech sector. It is not a unit inside the economy ministry."
+        },
+        {
+          "name": "Spectrum query",
+          "description": "Spectrum query is filed with Ministry of High-Tech Industry. High-tech industry is its own minister, covering digital government programmes and the tech sector. It is not a unit inside the economy ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Digital service account file, so Ministry of High-Tech Industry sends the applicant back.",
+        "Tech company certificate slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Spectrum query was issued without the stamp Ministry of High-Tech Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of High-Tech Industry will not open a Digital service account file from a phone photo alone.",
+        "Keep the stamped receipt for Tech company certificate with the Armenian identity card until Ministry of High-Tech Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Digital service account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Digital service account",
+              "body": "High-tech industry is its own minister, covering digital government programmes and the tech sector. It is not a unit inside the economy ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Digital service account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Digital service account receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-territorial-administration-and-infrastructure",
+      "name": "Ministry of Territorial Administration and Infrastructure",
+      "description": "Territorial administration and infrastructure cover the marzes, roads, and local communities in one portfolio.",
+      "icon": "Bus",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Community certificate",
+          "description": "Community certificate is filed with Ministry of Territorial Administration and Infrastructure. Territorial administration and infrastructure cover the marzes, roads, and local communities in one portfolio."
+        },
+        {
+          "name": "Road permit",
+          "description": "Road permit is filed with Ministry of Territorial Administration and Infrastructure. Territorial administration and infrastructure cover the marzes, roads, and local communities in one portfolio."
+        },
+        {
+          "name": "Vehicle registration query",
+          "description": "Vehicle registration query is filed with Ministry of Territorial Administration and Infrastructure. Territorial administration and infrastructure cover the marzes, roads, and local communities in one portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Community certificate file, so Ministry of Territorial Administration and Infrastructure sends the applicant back.",
+        "Road permit slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vehicle registration query was issued without the stamp Ministry of Territorial Administration and Infrastructure requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Territorial Administration and Infrastructure will not open a Community certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Road permit with the Armenian identity card until Ministry of Territorial Administration and Infrastructure marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Community certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Community certificate",
+              "body": "Territorial administration and infrastructure cover the marzes, roads, and local communities in one portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Community certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Community certificate receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment",
+      "name": "Ministry of Environment",
+      "description": "Environment issues permits for mines and protected areas, including around Sevan.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Environment. Environment issues permits for mines and protected areas, including around Sevan."
+        },
+        {
+          "name": "Lake Sevan activity permit",
+          "description": "Lake Sevan activity permit is filed with Ministry of Environment. Environment issues permits for mines and protected areas, including around Sevan."
+        },
+        {
+          "name": "Waste operator file",
+          "description": "Waste operator file is filed with Ministry of Environment. Environment issues permits for mines and protected areas, including around Sevan."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Environmental permit file, so Ministry of Environment sends the applicant back.",
+        "Lake Sevan activity permit slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Waste operator file was issued without the stamp Ministry of Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Environment will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for Lake Sevan activity permit with the Armenian identity card until Ministry of Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "Environment issues permits for mines and protected areas, including around Sevan. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-emergency-situations",
+      "name": "Ministry of Emergency Situations",
+      "description": "Emergency situations is a full ministry, covering rescue services and disaster compensation files.",
+      "icon": "Shield",
+      "accent": "#B91C1C",
+      "services": [
+        {
+          "name": "Disaster compensation file",
+          "description": "Disaster compensation file is filed with Ministry of Emergency Situations. Emergency situations is a full ministry, covering rescue services and disaster compensation files."
+        },
+        {
+          "name": "Rescue incident report",
+          "description": "Rescue incident report is filed with Ministry of Emergency Situations. Emergency situations is a full ministry, covering rescue services and disaster compensation files."
+        },
+        {
+          "name": "Fire-safety certificate",
+          "description": "Fire-safety certificate is filed with Ministry of Emergency Situations. Emergency situations is a full ministry, covering rescue services and disaster compensation files."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Disaster compensation file file, so Ministry of Emergency Situations sends the applicant back.",
+        "Rescue incident report slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Fire-safety certificate was issued without the stamp Ministry of Emergency Situations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Emergency Situations will not open a Disaster compensation file file from a phone photo alone.",
+        "Keep the stamped receipt for Rescue incident report with the Armenian identity card until Ministry of Emergency Situations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Disaster compensation file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Disaster compensation file",
+              "body": "Emergency situations is a full ministry, covering rescue services and disaster compensation files. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Disaster compensation file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Disaster compensation file receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "Defence handles military service papers. It is separate from internal affairs. Residents open the file in Yerevan and must show the Armenian identity card.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service certificate",
+          "description": "Military service certificate is filed with Ministry of Defence. Defence handles military service papers. It is separate from internal affairs. Residents open the file in Yerevan and must show the Armenian identity card."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence. Defence handles military service papers. It is separate from internal affairs. Residents open the file in Yerevan and must show the Armenian identity card."
+        },
+        {
+          "name": "Veteran note",
+          "description": "Veteran note is filed with Ministry of Defence. Defence handles military service papers. It is separate from internal affairs. Residents open the file in Yerevan and must show the Armenian identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Armenian identity card spelling does not match the Military service certificate file, so Ministry of Defence sends the applicant back.",
+        "Defence clearance slots in Yerevan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran note was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Armenian identity card. Ministry of Defence will not open a Military service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the Armenian identity card until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service certificate",
+              "body": "Defence handles military service papers. It is separate from internal affairs. Residents open the file in Yerevan and must show the Armenian identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Armenian identity card to the form",
+              "body": "The name and number on the Armenian identity card must match the Military service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service certificate receipt before you leave Yerevan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
